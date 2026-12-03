@@ -1,0 +1,14 @@
+dummy_column,VIF,level,predictor,df,GVIF,GVIF^(1/(2*df))
+type_grp_Acute Care - Veterans Administration,1.0379326287657773,dummy,,,,
+type_grp_Critical Access Hospitals,1.0497293472115938,dummy,,,,
+ownership_model_Government - Hospital District or Authority,1.0621436516979907,dummy,,,,
+ownership_model_Government - Local,1.062098052728519,dummy,,,,
+ownership_model_Government - State,1.0141404521959294,dummy,,,,
+ownership_model_Other ownership,1.0109378387333223,dummy,,,,
+ownership_model_Proprietary,1.1197555603246008,dummy,,,,
+ownership_model_Voluntary non-profit - Church,1.0645436750847772,dummy,,,,
+ownership_model_Voluntary non-profit - Other,1.0853536872823568,dummy,,,,
+Emergency Services_No,1.029719137182271,dummy,,,,
+,,predictor,Hospital Type,2.0,1.0767312368477395,1.0186543124866954
+,,predictor,Hospital Ownership,7.0,1.1045007230461028,1.0071247898634828
+,,predictor,Emergency Services,1.0,1.0297191371822723,1.0147507758963639

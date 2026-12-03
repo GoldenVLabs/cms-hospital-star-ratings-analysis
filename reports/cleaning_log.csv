@@ -1,0 +1,8 @@
+step,description,rows_before,rows_removed,rows_after,note
+1,Start: official CMS extract (all hospitals),5435,0,5435,"5,435 hospitals x 38 columns; hash verified"
+2,Drop hospitals with no published overall rating ('Not Available'),5435,2269,3166,"Excluded, not imputed"
+3,Drop rated hospitals missing any predictor,3166,0,3166,None were missing
+4,"Create high_rating (1 = 4-5 stars, 0 = 1-3 stars)",3166,0,3166,"high = 1328, not high = 1838"
+5,Collapse ownership levels with < 30 rated hospitals into 'Other ownership',3166,0,3166,Physician (18); Government - Federal (12); Tribal (3) -> Other ownership (33)
+6,VA alias fix: VHA ownership coded to the ownership reference in the model (the VA effect is carried by the VA hospital-type term),3166,0,3166,112 hospitals; VA type == VHA ownership: True
+7,Final modeling sample,3166,0,3166,No values imputed

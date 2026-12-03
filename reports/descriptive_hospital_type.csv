@@ -1,0 +1,4 @@
+type_grp,n,n_high,n_not_high,pct_high,pct_of_sample
+Acute Care Hospitals,2654,1067,1587,40.2,83.8
+Critical Access Hospitals,400,174,226,43.5,12.6
+Acute Care - Veterans Administration,112,87,25,77.7,3.5

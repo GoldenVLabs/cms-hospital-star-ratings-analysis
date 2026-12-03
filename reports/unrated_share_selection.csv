@@ -1,0 +1,24 @@
+,,n,n_rated,n_unrated,pct_unrated
+Hospital Type,Acute Care Hospitals,3094,2654,440,14.2
+Hospital Type,Critical Access Hospitals,1386,400,986,71.1
+Hospital Type,Psychiatric,632,0,632,100.0
+Hospital Type,Acute Care - Veterans Administration,132,112,20,15.2
+Hospital Type,Childrens,94,0,94,100.0
+Hospital Type,Rural Emergency Hospital,49,0,49,100.0
+Hospital Type,Acute Care - Department of Defense,32,0,32,100.0
+Hospital Type,Dedicated Cancer Care,11,0,11,100.0
+Hospital Type,Long-term,5,0,5,100.0
+Emergency Services,Yes,4501,3017,1484,33.0
+Emergency Services,No,934,149,785,84.0
+Hospital Ownership,Voluntary non-profit - Private,2341,1623,718,30.7
+Hospital Ownership,Proprietary,1064,498,566,53.2
+Hospital Ownership,Government - Hospital District or Authority,512,229,283,55.3
+Hospital Ownership,Government - Local,391,177,214,54.7
+Hospital Ownership,Voluntary non-profit - Other,350,240,110,31.4
+Hospital Ownership,Voluntary non-profit - Church,261,216,45,17.2
+Hospital Ownership,Government - State,212,38,174,82.1
+Hospital Ownership,Veterans Health Administration,132,112,20,15.2
+Hospital Ownership,Physician,80,18,62,77.5
+Hospital Ownership,Government - Federal,43,12,31,72.1
+Hospital Ownership,Department of Defense,32,0,32,100.0
+Hospital Ownership,Tribal,17,3,14,82.4

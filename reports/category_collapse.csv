@@ -1,0 +1,12 @@
+Hospital Ownership,n_rated,collapsed,model_level
+Voluntary non-profit - Private,1623,False,Voluntary non-profit - Private
+Proprietary,498,False,Proprietary
+Voluntary non-profit - Other,240,False,Voluntary non-profit - Other
+Government - Hospital District or Authority,229,False,Government - Hospital District or Authority
+Voluntary non-profit - Church,216,False,Voluntary non-profit - Church
+Government - Local,177,False,Government - Local
+Veterans Health Administration,112,False,Veterans Health Administration
+Government - State,38,False,Government - State
+Physician,18,True,Other ownership
+Government - Federal,12,True,Other ownership
+Tribal,3,True,Other ownership

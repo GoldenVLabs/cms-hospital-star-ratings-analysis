@@ -1,0 +1,11 @@
+metric,value
+McFadden pseudo-R2,0.03442390035816001
+Accuracy at 0.5 (in-sample),0.6064434617814277
+Majority baseline accuracy (in-sample),0.5805432722678459
+ROC AUC (in-sample),0.6099895364919963
+Accuracy at 0.5 (20% hold-out),0.5993690851735016
+Majority baseline accuracy (20% hold-out),0.580441640378549
+ROC AUC (20% hold-out),0.6203978015691402
+Hosmer-Lemeshow statistic,1.248460858176629
+Hosmer-Lemeshow df,4.0
+Hosmer-Lemeshow p,0.8700572128653496
